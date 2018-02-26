@@ -1,1 +1,1 @@
-Veebirakendused
+Veebirakenduste wiki leht.
