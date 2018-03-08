@@ -1,6 +1,6 @@
 Andmebaasid: MySQL
 Frontend: HTML, CSS, JavaScript
-Backend: PHP/Java
+Backend: PHP
 
 
 Meeskond:
