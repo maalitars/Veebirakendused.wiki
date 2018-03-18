@@ -8,4 +8,4 @@ Lisasime Google Maps kaardi esilehele (home), kus märkisime ära Tasku keskuses
 
 ## Mitmekeelne kasutajaliides
 
-Kasutajaliides on meil eesti- ja inglisekeelne. Eelistust saab valida sisse logimise eel.
+Kasutajaliides on meil eesti- ja inglisekeelne. Eelistust saab valida sisse logimise eel, sisse logimise lehel.
