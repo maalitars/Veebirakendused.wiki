@@ -1,0 +1,1 @@
+Tehtud võtted etapiks 2
