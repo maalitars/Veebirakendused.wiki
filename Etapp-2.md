@@ -4,7 +4,7 @@ Tegime algelise funktsiooni javascripti abil, kus filmide lehel saab žanrite ka
 
 ## Veebilehel sisu esitamine kaardil
 
-Lisasime Google Maps kaardi esilehele (home), kus märkisime ära Tasku keskuse asukoha.
+Lisasime Google Maps kaardi esilehele (home), kus märkisime ära Tasku keskuses asuva Cinamoni kino asukoha.
 
 ## Mitmekeelne kasutajaliides
 
