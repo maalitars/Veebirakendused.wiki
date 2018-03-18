@@ -1,3 +1,5 @@
+### Võtted
+
 ## Javascriptiga muudatuste tegemine
 
 Tegime algelise funktsiooni javascripti abil, kus filmide lehel saab žanrite kaupa filmide nimesid filtreerida.
