@@ -1,5 +1,11 @@
-## 1. Javascriptiga muudatuste tegemine
+## Javascriptiga muudatuste tegemine
 
-## 2. Veebilehel sisu esitamine kaardil
+Tegime algelise funktsiooni javascripti abil, kus filmide lehel saab žanrite kaupa filmide nimesid filtreerida.
 
-## 3. Mitmekeelne kasutajaliides
+## Veebilehel sisu esitamine kaardil
+
+Lisasime Google Maps kaardi esilehele (home), kus märkisime ära Tasku keskuse asukoha.
+
+## Mitmekeelne kasutajaliides
+
+Kasutajaliides on meil eesti- ja inglisekeelne. Eelistust saab valida sisse logimise eel.
