@@ -1,0 +1,1 @@
+# Kolmandal etapil tehtud võtted
