@@ -15,3 +15,5 @@ Kasutaja saab laadida veebilehele ülesse enda profiilipildi.
 ### Otsingumootoritele optimeerimine
 Täitsime kõik 6 soovituslikku punkti otsingumootoritele optimeerimiseks.
 
+### CDN failide test
+
