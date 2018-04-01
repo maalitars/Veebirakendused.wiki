@@ -19,4 +19,4 @@ Täitsime kõik 6 soovituslikku punkti otsingumootoritele optimeerimiseks.
 jQuery abil implementeeritud.
 
 ### Külastajate statistika kogumine
-
+Kogume külastamiste kohta infot.
