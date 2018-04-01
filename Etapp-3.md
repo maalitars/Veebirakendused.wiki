@@ -16,6 +16,7 @@ Kasutaja saab laadida veebilehele ülesse enda profiilipildi.
 Täitsime kõik 6 soovituslikku punkti otsingumootoritele optimeerimiseks.
 
 ### CDN failide test
+jQuery abil implementeeritud.
 
 ### Külastajate statistika kogumine
 
