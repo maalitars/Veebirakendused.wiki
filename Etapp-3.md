@@ -17,3 +17,5 @@ Täitsime kõik 6 soovituslikku punkti otsingumootoritele optimeerimiseks.
 
 ### CDN failide test
 
+### Külastajate statistika kogumine
+
