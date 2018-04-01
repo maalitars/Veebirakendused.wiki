@@ -6,5 +6,12 @@ Salvestame kasutajate andmed andmebaasi ning kasutaja lisatud profiilipilt salve
 ### Agregeeritud andmete esitamine
 Arvutame veebilehe kasutajate arvu andmebaasi põhjal.
 
+### Meldimise järel näidatakse lehte, millele kasutaja soovis minna.
+Veebilehe sisule ligipääsemiseks peab inimene tegema endale kasutaja.
 
+### Interaktiivne ehk rakendusesisene abiinfo
+Avalehel on interaktiivne selgitus SeenItAll veebilehe võimalustest.
+
+### Faililaadimisevorm
+Kasutaja saab laadida veebilehele ülesse enda profiilipildi.
 
