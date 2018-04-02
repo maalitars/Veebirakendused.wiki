@@ -20,3 +20,6 @@ jQuery abil implementeeritud.
 
 ### Külastajate statistika kogumine
 Kogume külastamiste kohta infot.
+
+### Facebookiga autentimine
+Veebilehele on võimalik siseneda ka Facebooki kasutajaga
