@@ -5,4 +5,6 @@
 
 [Etapp 2](https://github.com/maalitars/Veebirakendused/wiki/Etapp-2)
 
+[Etapp 3](https://github.com/maalitars/Veebirakendused/wiki/Etapp-3)
+
 
