@@ -21,3 +21,7 @@ Andmed.php alamlehel olevale infole ei pääse ligi enne, kui on sisse logitud.
 ## Autentimine
 
 Veebilehele saab sisse logida ka ID-kaardiga.
+
+## Pangalingi kasutamine
+
+Localhostis pangalingi kasutamine.
