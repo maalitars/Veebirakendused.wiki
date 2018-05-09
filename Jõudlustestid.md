@@ -2,4 +2,4 @@ Jõudlustestid said läbi viidud keskkonnas loadimpact.com. Test hõlmas järk-j
 
 ### Kasutajate arv ning lehelaadimise aeg
 ![](https://i.imgur.com/bpvsiJW.png)
-![](https://i.imgur.com/sZLLpfT.png)
+![](https://i.imgur.com/3DGjPS5.png)
