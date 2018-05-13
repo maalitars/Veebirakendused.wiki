@@ -21,9 +21,11 @@ Siin näha, et VU load time on oluliselt aeglasem, kui testimise server asub vee
 ### Mälu ja CPU jõudluse muutus olenevalt kasutajate arvust 
 ![](https://i.imgur.com/EEuupSQ.png)
 
-Jmeteriga katsetasime veel sarnast jõudlustesti teha olukorras, kus kasutajaid on rohkem - 200.
+Jmeteriga katsetasime veel sarnast jõudlustesti teha olukorras, kus kasutajaid on rohkem.
 
 ### Jmeter'i jõudlustest
+Testi info...
+![](https://i.imgur.com/HetKWRO.png)
 ![](https://i.imgur.com/YUKdQBU.png)
 
 Siin testisime ka veebirakenduse esilehe laadimisekiirust ja kuna sel alamlehel on rohkem infot, siis on ka minimaalne response time kõrgem ja avg. bytes samuti.
