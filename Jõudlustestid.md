@@ -26,4 +26,4 @@ Jmeteriga katsetasime veel sarnast jõudlustesti teha olukorras, kus kasutajaid 
 ### Jmeter'i jõudlustest
 ![](https://i.imgur.com/YUKdQBU.png)
 
-Siin testisime ka veebirakenudse esilehe laadimisekiirust ja kuna seal on rohkem infot, siis on ka minimaalne response time kõrgem ja avg. bytes samuti.
+Siin testisime ka veebirakenduse esilehe laadimisekiirust ja kuna sel alamlehel on rohkem infot, siis on ka minimaalne response time kõrgem ja avg. bytes samuti.
