@@ -1,6 +1,6 @@
 Lehe 46.101.6.112/login.php optimeerimine
 
-Algseis:
+### Algseis:
 
 Desktopi vaates ja mobiili vaates
 
@@ -15,4 +15,13 @@ Desktopi vaates ja mobiili vaates
 ![viies pilt](https://imgur.com/gbNysez)
 
 ![kuues pilt](https://imgur.com/AJRAa9Z)
+
+
+### Optimeerimised
+
+Lisasime välise cdn skripti juurde märksõna “async”, sest ilma selleta on välise javascripti faili laadimine blokeeriv ning see aeglustab lehe laadimist . Lisandusega “async” muutsime javascripti faili toomise asünkroonseks. https://developers.google.com/speed/docs/insights/BlockingJS
+Skoor muutus: desktop 86 -> 96, mobiil 32 -> 86
+
+Render blocking external stylesheets: soovitati tõsta css html koodi sisse, kui see on piisavalt lühike. Kuna meie css fail on vägagi pikk, siis me seda teha ei saanud. Otsutasin proovida minimeerida css faili, et see laeks kiirmini ära. Esialgu pole skoor paranenud (ega halvenenud) pärast selle muudatuse sisseviimist. https://developers.google.com/speed/docs/insights/OptimizeCSSDelivery
+
 
