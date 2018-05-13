@@ -28,17 +28,17 @@ Skoor muutus: desktop 86 -> 96, mobiil 32 -> 86
 
 4. Leverage browser caching. Lisasin .htaccess faili read:
 
-<IfModule mod_expires.c>
-  ExpiresActive on
-  ExpiresByType text/css                  "access plus 1 year"
-  ExpiresByType application/javascript    "access plus 1 year"
-</IfModule>
+`<IfModule mod_expires.c>`
+  `ExpiresActive on`
+  `ExpiresByType text/css                  "access plus 1 year"`
+  `ExpiresByType application/javascript    "access plus 1 year"`
+`</IfModule>`
 
-<IfModule mod_headers.c>
-  <FilesMatch "\.(js|css)(\.gz)?$">
-    Header set Cache-Control "max-age=2628000, public"
-  </FilesMatch>
-</IfModule>
+`<IfModule mod_headers.c>`
+  `<FilesMatch "\.(js|css)(\.gz)?$">`
+    `Header set Cache-Control "max-age=2628000, public"`
+  `</FilesMatch>`
+`</IfModule>`
 
 Algul ei muutunud midagi. Testimine ütles ikkagi, et css ja js failidele pole cachimise pikkust määratud. Proovisin serverisse paigaldada mod_headers.c ja mod_expires.c moodulid. Server väitis, et need on juba paigaldatud ja aktiveeritud. Testimine andis endiselt tulemuseks, et css ja js failidele pole cachimise pikkust määratud.
 
