@@ -8,13 +8,13 @@ Desktopi vaates ja mobiili vaates
 
 ![teine pilt](https://i.imgur.com/IA5SQCv.png)
 
-![kolmas pilt](https://imgur.com/uoSVrcl)
+![kolmas pilt](https://i.imgur.com/uoSVrcl)
 
-![neljas pilt](https://imgur.com/WJHgYPp)
+![neljas pilt](https://i.imgur.com/WJHgYPp)
 
-![viies pilt](https://imgur.com/gbNysez)
+![viies pilt](https://i.imgur.com/gbNysez)
 
-![kuues pilt](https://imgur.com/AJRAa9Z)
+![kuues pilt](https://i.imgur.com/AJRAa9Z)
 
 
 ### Optimeerimised
