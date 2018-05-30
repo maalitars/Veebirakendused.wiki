@@ -20,4 +20,4 @@
 
 10. Sisselogimine ID-kaardiga
 
-11. Pangalingi kaudu annetuse tegemine?
+11. Pangalingi kaudu annetuse tegemine
