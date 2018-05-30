@@ -12,13 +12,12 @@
 
 6. Pildi lisamine andmete lehel
 
-7. Sisselogimine emaili ja parooliga
+7. Pildi kustutamine andmete lehel
 
-8. Sisselogimine facebooki kontoga
+8. Sisselogimine emaili ja parooliga
 
-9. Sisselogimine ID-kaardiga
+9. Sisselogimine facebooki kontoga
 
-10.
+10. Sisselogimine ID-kaardiga
 
-
-...
+11. Pangalingi kaudu annetuse tegemine?
